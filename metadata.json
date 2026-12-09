@@ -1,0 +1,6 @@
+{
+  "name": "Abuja Car",
+  "description": "Drive more, worry less – car deals made easy. Luxury car rental, vehicle discovery, and automotive marketplace in Abuja, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
